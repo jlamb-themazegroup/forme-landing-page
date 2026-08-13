@@ -194,16 +194,19 @@
   .btn-primary:hover { background: var(--color-accent-03); border-color: var(--color-accent-03); }
   .btn-primary:focus-visible { outline: 2px solid var(--color-accent-primary); outline-offset: 2px; }
   .btn-primary:disabled { background: var(--color-light-background); color: var(--color-neutral-04); border-color: var(--color-neutral-04); cursor: not-allowed; }
-  /* btn-secondary — modeled on the real "Select a Size" control: 12px/400,
-     verified focus (border → accent-primary/sienna) and disabled (→ neutral-04)
-     states, real padding "8px 32px 8px 12px" (asymmetric to make room for a
-     dropdown chevron the real control has and this one doesn't — approximated
-     here as 8px/20px, the midpoint, since there's no icon to offset for). The
-     real control has no authored hover state — none is added here either, to
-     keep the CSS honest about what was actually observed. */
+  /* btn-secondary — modeled on the real "Select a Size" control: real captured
+     size was 12px/400, but font-size is set to match .btn-primary (16px) here
+     for visual consistency between the two — a deliberate override of the raw
+     data, not a claim that the source control renders at 16px. Verified focus
+     (border → accent-primary/sienna) and disabled (→ neutral-04) states, real
+     padding "8px 32px 8px 12px" (asymmetric to make room for a dropdown
+     chevron the real control has and this one doesn't — approximated here as
+     8px/20px, the midpoint, since there's no icon to offset for). The real
+     control has no authored hover state — none is added here either, to keep
+     the CSS honest about what was actually observed. */
   .btn-secondary {
     padding: var(--space-2) var(--space-5);
-    font-size: var(--font-size-01);
+    font-size: var(--font-size-03);
     background: var(--color-light-background);
     color: var(--color-light-text);
     border-color: var(--color-light-border);
@@ -306,7 +309,7 @@
   .newsletter-form input {
     flex: 1;
     padding: var(--space-4);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-sm);
     border: 1px solid var(--color-inverse-border);
     background: transparent;
     color: var(--color-inverse-text);
@@ -317,7 +320,7 @@
   .newsletter-form input:focus-visible { border-color: var(--color-accent-primary); outline: none; }
   .newsletter-form button {
     padding: var(--space-4) var(--space-6);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-sm);
     background: var(--color-inverse-text);
     color: var(--color-inverse-background);
     font-weight: 700;
